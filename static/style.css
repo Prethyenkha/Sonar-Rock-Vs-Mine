@@ -1,0 +1,108 @@
+/* General Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f1f6f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container for the App */
+.container {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Prediction Form */
+.prediction-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Grid Layout for 60 Inputs */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Buttons */
+.btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* Result Styling */
+.result {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Rock Result */
+.result.rock {
+    background: #e6ffed;
+    color: #28a745;
+    border-left: 5px solid #28a745;
+}
+
+/* Mine Result */
+.result.mine {
+    background: #ffe6e6;
+    color: #dc3545;
+    border-left: 5px solid #dc3545;
+}
+
+/* Unknown/Error Result */
+.result.unknown {
+    background: #f0f0f0;
+    color: #333;
+    border-left: 5px solid #666;
+}
