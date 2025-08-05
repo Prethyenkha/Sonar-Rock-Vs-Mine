@@ -1,4 +1,4 @@
-# 🎯 Sonar Rock vs Mine Prediction (Flask + Logistic Regression)
+# 🎯 Sonar Rock vs Mine Prediction
 
 This project is a **machine learning web application** built using **Flask** and a **Logistic Regression model**.  
 It predicts whether a sonar signal is bouncing off a **Rock** or a **Mine** based on 60 sonar feature values.
@@ -66,22 +66,9 @@ model.fit(X_train, y_train)
 
 joblib.dump(model, 'sonar_model.pkl')
 
-🎨 UI Highlights
-Responsive grid layout for 60 inputs
+## 🖼️ App Preview️
 
-Modern button styling
-
-Color-coded predictions
-
-Error handling
-
-📝 License
-This project is for educational purposes. Free to use and modify. ✨
-
-💡 Author
-Developed by [Prethyenkha S] ❤️
+<img width="1365" height="617" alt="Screenshot 2025-08-05 145353" src="https://github.com/user-attachments/assets/1fcd97a4-84f5-4bd4-92c0-564c540659ae" />
 
 
 ---
-
-Do you want me to **zip the entire project folder** (with `app.py`, `templates/`, `static/`, `requirements.txt`, and this README)
